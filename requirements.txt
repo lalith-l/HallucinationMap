@@ -1,0 +1,10 @@
+transformers
+torch
+sentence-transformers
+streamlit
+pandas
+datasets
+plotly
+tqdm
+scikit-learn
+openai
